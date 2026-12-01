@@ -1,0 +1,2149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Unión Escuelas de Taekwon-Do ITFU Concordia. Academia de artes marciales con más de 15 años formando personas con disciplina, respeto y excelencia. Clases para niños, jóvenes y adultos.">
+    <meta name="keywords" content="Taekwon-Do, ITF, ITFU, Concordia, Entre Ríos, artes marciales, defensa personal, clases de taekwondo, academia, entrenamiento">
+    <meta name="author" content="Unión Escuelas de Taekwon-Do de la Concordia">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Unión Escuelas de Taekwon-Do ITFU - Concordia">
+    <meta property="og:description" content="Formando personas con disciplina, respeto y excelencia desde hace más de 15 años.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_AR">
+    <title>Unión Escuelas de Taekwon-Do ITFU | Concordia - Entre Ríos</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Ccircle cx='100' cy='100' r='98' fill='%23F5F0D0' stroke='%23000' stroke-width='2'/%3E%3Ccircle cx='100' cy='100' r='75' fill='%23003399' stroke='%23000' stroke-width='2'/%3E%3Cpath d='M 80 85 Q 80 75 90 75 L 110 75 Q 120 75 120 85 L 120 115 Q 120 125 110 125 L 90 125 Q 80 125 80 115 Z' fill='%23FFD700' stroke='%23000' stroke-width='2'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SportsOrganization",
+      "name": "Unión Escuelas de Taekwon-Do ITFU",
+      "description": "Academia de Taekwon-Do ITF en Concordia, Entre Ríos, Argentina",
+      "sport": "Taekwon-Do",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Concordia",
+        "addressRegion": "Entre Ríos",
+        "addressCountry": "AR"
+      },
+      "email": "lcponti@gmail.com",
+      "sameAs": [
+        "https://www.instagram.com/caf.taekwondo.concordia"
+      ]
+    }
+    </script>
+
+    <style>
+        :root {
+            --azul-escudo: #003399;
+            --azul-profundo: #001f5c;
+            --azul-medio: #1a4fa3;
+            --azul-claro: #3366cc;
+            --azul-suave: #e8eef7;
+            --rojo-marcial: #8B1A1A;
+            --rojo-claro: #A52A2A;
+            --instagram-color: #E1306C;
+            --instagram-hover: #C13584;
+            --blanco: #ffffff;
+            --gris-oscuro: #1a1a2e;
+            --gris-medio: #4a4a5a;
+            --gris-claro: #f5f7fa;
+            --sombra: 0 10px 40px rgba(0, 31, 92, 0.15);
+            --sombra-fuerte: 0 20px 60px rgba(0, 31, 92, 0.25);
+            --transicion: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: auto;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--gris-oscuro);
+            line-height: 1.6;
+            overflow-x: hidden;
+            background: var(--blanco);
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Cinzel', serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        /* NAVEGACIÓN */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 1rem 0;
+            transition: var(--transicion);
+            background: transparent;
+        }
+
+        .navbar.scrolled {
+            background: rgba(0, 31, 92, 0.97);
+            backdrop-filter: blur(12px);
+            padding: 0.7rem 0;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .nav-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            text-decoration: none;
+            color: var(--blanco);
+        }
+
+        .nav-logo-text {
+            font-family: 'Cinzel', serif;
+            font-weight: 700;
+            font-size: 1.2rem;
+            letter-spacing: 1.5px;
+            line-height: 1.3;
+        }
+
+        .nav-logo-text .line1 {
+            color: var(--blanco);
+            display: block;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-menu a {
+            color: var(--blanco);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            position: relative;
+            padding: 0.5rem 0;
+            transition: var(--transicion);
+            cursor: pointer;
+        }
+
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--rojo-marcial);
+            transition: var(--transicion);
+        }
+
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+
+        .nav-menu a:hover {
+            color: var(--rojo-claro);
+        }
+
+        .nav-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--blanco);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 100vh;
+            background: 
+                linear-gradient(135deg, rgba(0, 31, 92, 0.92) 0%, rgba(0, 51, 153, 0.85) 50%, rgba(26, 79, 163, 0.78) 100%),
+                radial-gradient(circle at 20% 50%, rgba(139, 26, 26, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(139, 26, 26, 0.06) 0%, transparent 40%);
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            padding: 6rem 2rem 4rem;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image: 
+                repeating-linear-gradient(45deg, transparent, transparent 35px, rgba(255,255,255,0.02) 35px, rgba(255,255,255,0.02) 36px),
+                repeating-linear-gradient(-45deg, transparent, transparent 35px, rgba(255,255,255,0.02) 35px, rgba(255,255,255,0.02) 36px);
+            pointer-events: none;
+        }
+
+        .hero-decoration {
+            position: absolute;
+            font-size: 20rem;
+            color: rgba(255, 255, 255, 0.03);
+            font-family: 'Cinzel', serif;
+            font-weight: 900;
+            pointer-events: none;
+            user-select: none;
+        }
+
+        .hero-decoration.left {
+            top: 10%;
+            left: -5%;
+            transform: rotate(-15deg);
+        }
+
+        .hero-decoration.right {
+            bottom: 5%;
+            right: -5%;
+            transform: rotate(15deg);
+        }
+
+        .hero-content {
+            max-width: 900px;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+            color: var(--blanco);
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(139, 26, 26, 0.4);
+            padding: 0.6rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 2rem;
+            color: var(--blanco);
+        }
+
+        .hero-badge i {
+            color: var(--rojo-claro);
+        }
+
+        .hero-title {
+            font-size: clamp(2.2rem, 5vw, 4rem);
+            font-weight: 900;
+            margin-bottom: 1.5rem;
+            letter-spacing: 1px;
+            text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-title .highlight {
+            color: var(--blanco);
+            display: block;
+            font-size: 0.6em;
+            font-weight: 600;
+            letter-spacing: 3px;
+            margin-top: 0.5rem;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1rem, 2vw, 1.25rem);
+            font-weight: 300;
+            max-width: 700px;
+            margin: 0 auto 2.5rem;
+            opacity: 0.95;
+            line-height: 1.7;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            padding: 1rem 2rem;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: var(--transicion);
+            cursor: pointer;
+            border: none;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .btn-primary {
+            background: var(--rojo-marcial);
+            color: var(--blanco);
+            box-shadow: 0 8px 25px rgba(139, 26, 26, 0.4);
+        }
+
+        .btn-primary:hover {
+            background: var(--rojo-claro);
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(139, 26, 26, 0.5);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--blanco);
+            border: 2px solid var(--blanco);
+        }
+
+        .btn-secondary:hover {
+            background: var(--blanco);
+            color: var(--azul-profundo);
+            transform: translateY(-3px);
+        }
+
+        .btn-dark {
+            background: var(--azul-escudo);
+            color: var(--blanco);
+        }
+
+        .btn-dark:hover {
+            background: var(--azul-profundo);
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(0, 51, 153, 0.4);
+        }
+
+        /* SECCIONES */
+        section {
+            padding: 6rem 2rem;
+            position: relative;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-label {
+            display: inline-block;
+            color: var(--rojo-marcial);
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+            position: relative;
+            padding: 0 2rem;
+        }
+
+        .section-label::before,
+        .section-label::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            width: 30px;
+            height: 1px;
+            background: var(--rojo-marcial);
+        }
+
+        .section-label::before { left: -20px; }
+        .section-label::after { right: -20px; }
+
+        .section-title {
+            font-size: clamp(2rem, 4vw, 3rem);
+            color: var(--azul-profundo);
+            margin-bottom: 1rem;
+        }
+
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: var(--gris-medio);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* BENEFICIOS */
+        .beneficios {
+            background: var(--gris-claro);
+            position: relative;
+        }
+
+        .beneficios::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--azul-escudo), var(--rojo-marcial), var(--azul-escudo));
+        }
+
+        .beneficios-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .beneficio-card {
+            background: var(--blanco);
+            padding: 2.5rem 2rem;
+            border-radius: 8px;
+            border-top: 4px solid var(--azul-escudo);
+            box-shadow: var(--sombra);
+            transition: var(--transicion);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .beneficio-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(139, 26, 26, 0.04) 0%, transparent 100%);
+            opacity: 0;
+            transition: var(--transicion);
+        }
+
+        .beneficio-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--sombra-fuerte);
+            border-top-color: var(--rojo-marcial);
+        }
+
+        .beneficio-card:hover::before {
+            opacity: 1;
+        }
+
+        .beneficio-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--azul-escudo), var(--azul-medio));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            color: var(--blanco);
+            font-size: 1.8rem;
+            position: relative;
+            z-index: 1;
+            transition: var(--transicion);
+        }
+
+        .beneficio-card:hover .beneficio-icon {
+            background: linear-gradient(135deg, var(--rojo-marcial), var(--rojo-claro));
+            color: var(--blanco);
+            transform: rotate(-8deg) scale(1.05);
+        }
+
+        .beneficio-card h3 {
+            font-size: 1.3rem;
+            color: var(--azul-profundo);
+            margin-bottom: 0.8rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .beneficio-card p {
+            color: var(--gris-medio);
+            font-size: 0.95rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* PROGRAMAS */
+        .programas {
+            background: var(--blanco);
+        }
+
+        .programas-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .programa-card {
+            background: linear-gradient(145deg, var(--azul-profundo), var(--azul-escudo));
+            color: var(--blanco);
+            padding: 3rem 2.5rem;
+            border-radius: 12px;
+            position: relative;
+            overflow: hidden;
+            transition: var(--transicion);
+            box-shadow: var(--sombra);
+        }
+
+        .programa-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(139, 26, 26, 0.15) 0%, transparent 70%);
+            transition: var(--transicion);
+        }
+
+        .programa-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--sombra-fuerte);
+        }
+
+        .programa-card:hover::before {
+            top: -30%;
+            right: -30%;
+        }
+
+        .programa-edad {
+            position: absolute;
+            top: 1.5rem;
+            right: 1.5rem;
+            background: rgba(139, 26, 26, 0.25);
+            border: 1px solid var(--rojo-claro);
+            color: var(--blanco);
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .programa-icon {
+            font-size: 3rem;
+            color: var(--rojo-claro);
+            margin-bottom: 1.5rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .programa-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .programa-card p {
+            font-size: 1rem;
+            opacity: 0.9;
+            line-height: 1.7;
+            position: relative;
+            z-index: 1;
+        }
+
+        .programas-cta {
+            text-align: center;
+        }
+
+        /* INSTRUCTORES */
+        .instructores {
+            background: linear-gradient(135deg, var(--azul-profundo) 0%, var(--azul-escudo) 100%);
+            color: var(--blanco);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .instructores::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(139, 26, 26, 0.1) 0%, transparent 40%),
+                radial-gradient(circle at 90% 80%, rgba(139, 26, 26, 0.1) 0%, transparent 40%);
+        }
+
+        .instructores .section-title {
+            color: var(--blanco);
+        }
+
+        .instructores .section-subtitle {
+            color: rgba(255, 255, 255, 0.85);
+        }
+
+        .instructores-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .instructor-card {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            padding: 2.5rem 2rem;
+            border-radius: 8px;
+            transition: var(--transicion);
+            text-align: center;
+        }
+
+        .instructor-card:hover {
+            background: rgba(139, 26, 26, 0.15);
+            transform: translateY(-8px);
+            border-color: var(--rojo-claro);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .instructor-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 1.5rem;
+            background: linear-gradient(135deg, var(--rojo-marcial), var(--rojo-claro));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--blanco);
+            font-size: 2rem;
+            transition: var(--transicion);
+        }
+
+        .instructor-card:hover .instructor-icon {
+            transform: rotate(360deg) scale(1.1);
+        }
+
+        .instructor-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.8rem;
+            color: var(--rojo-claro);
+        }
+
+        .instructor-card p {
+            font-size: 0.95rem;
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+
+        .instructores-cta {
+            text-align: center;
+            margin-top: 3rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* SEDES */
+        .sedes {
+            background: var(--gris-claro);
+        }
+
+        .sedes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .sede-card {
+            background: var(--blanco);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--sombra);
+            transition: var(--transicion);
+            border: 1px solid rgba(0, 51, 153, 0.08);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .sede-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--sombra-fuerte);
+        }
+
+        .sede-header {
+            background: linear-gradient(135deg, var(--azul-escudo), var(--azul-medio));
+            color: var(--blanco);
+            padding: 1.5rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .sede-header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(139, 26, 26, 0.2) 0%, transparent 70%);
+        }
+
+        .sede-header h3 {
+            font-size: 1.4rem;
+            margin-bottom: 0.3rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .sede-header .sede-ciudad {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            font-weight: 400;
+            font-family: 'Inter', sans-serif;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .sede-body {
+            padding: 1.5rem 2rem;
+            flex-grow: 1;
+        }
+
+        .sede-item {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid var(--gris-claro);
+            display: flex;
+            align-items: flex-start;
+            gap: 0.8rem;
+            color: var(--gris-medio);
+            font-size: 0.95rem;
+        }
+
+        .sede-item:last-child {
+            border-bottom: none;
+        }
+
+        .sede-item i {
+            color: var(--azul-escudo);
+            margin-top: 0.2rem;
+            flex-shrink: 0;
+        }
+
+        .sede-item strong {
+            color: var(--azul-profundo);
+            display: block;
+            margin-bottom: 0.2rem;
+            font-size: 0.9rem;
+        }
+
+        .sede-footer {
+            padding: 0 2rem 1.5rem;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .btn-info {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.6rem 1.3rem;
+            background: var(--azul-escudo);
+            color: var(--blanco);
+            border: none;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: var(--transicion);
+            font-family: 'Inter', sans-serif;
+        }
+
+        .btn-info:hover {
+            background: var(--rojo-marcial);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(139, 26, 26, 0.3);
+        }
+
+        .btn-info i {
+            font-size: 0.9rem;
+        }
+
+        /* MODAL INFORMATIVO (solo lectura) */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 31, 92, 0.75);
+            backdrop-filter: blur(6px);
+            z-index: 2000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.35s ease, visibility 0.35s ease;
+        }
+
+        .modal-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .modal-overlay.active .modal-content {
+            transform: translateY(0) scale(1);
+            opacity: 1;
+        }
+
+        .modal-content {
+            background: var(--blanco);
+            border-radius: 12px;
+            width: 100%;
+            max-width: 560px;
+            max-height: 85vh;
+            overflow-y: auto;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+            transform: translateY(30px) scale(0.95);
+            opacity: 0;
+            transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.35s ease;
+            position: relative;
+        }
+
+        .modal-header {
+            background: linear-gradient(135deg, var(--azul-profundo), var(--azul-escudo));
+            color: var(--blanco);
+            padding: 1.5rem 2rem;
+            border-radius: 12px 12px 0 0;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .modal-header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 60%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(139, 26, 26, 0.3) 0%, transparent 70%);
+        }
+
+        .modal-title {
+            font-family: 'Cinzel', serif;
+            font-size: 1.3rem;
+            font-weight: 700;
+            position: relative;
+            z-index: 1;
+        }
+
+        .modal-subtitle {
+            font-size: 0.85rem;
+            opacity: 0.85;
+            font-family: 'Inter', sans-serif;
+            font-weight: 400;
+            position: relative;
+            z-index: 1;
+        }
+
+        .modal-close {
+            width: 36px;
+            height: 36px;
+            background: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            color: var(--blanco);
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: var(--transicion);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            position: relative;
+            z-index: 1;
+        }
+
+        .modal-close:hover {
+            background: var(--rojo-marcial);
+            border-color: var(--rojo-marcial);
+            transform: rotate(90deg);
+        }
+
+        .modal-body {
+            padding: 2rem;
+        }
+
+        .modal-info-section {
+            margin-bottom: 1.5rem;
+        }
+
+        .modal-info-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .modal-info-label {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: var(--rojo-marcial);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 0.5rem;
+        }
+
+        .modal-info-label i {
+            font-size: 1rem;
+            color: var(--azul-escudo);
+        }
+
+        .modal-info-text {
+            color: var(--gris-oscuro);
+            font-size: 1rem;
+            line-height: 1.6;
+            padding-left: 1.6rem;
+        }
+
+        .modal-info-text strong {
+            color: var(--azul-profundo);
+        }
+
+        /* Link de Instagram dentro del modal */
+        .modal-instagram-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            padding: 0.7rem 1.2rem;
+            background: linear-gradient(135deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            color: var(--blanco);
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: var(--transicion);
+            box-shadow: 0 4px 12px rgba(225, 48, 108, 0.3);
+        }
+
+        .modal-instagram-link:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 8px 20px rgba(225, 48, 108, 0.5);
+        }
+
+        .modal-instagram-link i {
+            font-size: 1.2rem;
+        }
+
+        .modal-footer-simple {
+            padding: 0 2rem 2rem;
+            display: flex;
+            justify-content: center;
+        }
+
+        .btn-modal-close {
+            padding: 0.8rem 2rem;
+            background: var(--azul-escudo);
+            color: var(--blanco);
+            border: none;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: var(--transicion);
+            font-family: 'Inter', sans-serif;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-modal-close:hover {
+            background: var(--rojo-marcial);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(139, 26, 26, 0.3);
+        }
+
+        body.modal-open {
+            overflow: hidden;
+        }
+
+        /* CONTACTO */
+        .contacto {
+            background: var(--blanco);
+            position: relative;
+        }
+
+        .contacto-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .contacto-info {
+            background: linear-gradient(135deg, var(--azul-profundo), var(--azul-escudo));
+            color: var(--blanco);
+            padding: 3rem;
+            border-radius: 12px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contacto-info::before {
+            content: '';
+            position: absolute;
+            bottom: -50%;
+            right: -50%;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(139, 26, 26, 0.15) 0%, transparent 70%);
+        }
+
+        .contacto-info h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .contacto-info > p {
+            opacity: 0.9;
+            margin-bottom: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .contacto-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .contacto-item-icon {
+            width: 45px;
+            height: 45px;
+            background: rgba(139, 26, 26, 0.25);
+            border: 1px solid var(--rojo-claro);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--blanco);
+            flex-shrink: 0;
+        }
+
+        .contacto-item-text {
+            font-size: 0.95rem;
+        }
+
+        .contacto-item-text strong {
+            display: block;
+            font-size: 0.8rem;
+            color: var(--rojo-claro);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 0.2rem;
+        }
+
+        .contacto-form {
+            background: var(--blanco);
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: var(--sombra);
+            border: 1px solid rgba(0, 51, 153, 0.08);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--azul-profundo);
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.9rem 1rem;
+            border: 2px solid var(--azul-suave);
+            border-radius: 6px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.95rem;
+            transition: var(--transicion);
+            background: var(--gris-claro);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--azul-escudo);
+            background: var(--blanco);
+            box-shadow: 0 0 0 4px rgba(0, 51, 153, 0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-submit {
+            width: 100%;
+            padding: 1rem;
+            background: var(--azul-escudo);
+            color: var(--blanco);
+            border: none;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: var(--transicion);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .form-submit:hover {
+            background: var(--rojo-marcial);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(139, 26, 26, 0.3);
+        }
+
+        .form-submit:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--gris-oscuro);
+            color: var(--blanco);
+            padding: 4rem 2rem 1.5rem;
+        }
+
+        .footer-grid {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-brand h4 {
+            font-size: 1.5rem;
+            color: var(--rojo-claro);
+            margin-bottom: 1rem;
+        }
+
+        .footer-brand p {
+            opacity: 0.8;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+            max-width: 400px;
+        }
+
+        .footer-contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            margin-bottom: 0.8rem;
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        .footer-contact-item i {
+            color: var(--rojo-claro);
+            width: 20px;
+        }
+
+        .footer-col h5 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.1rem;
+            color: var(--rojo-claro);
+            margin-bottom: 1.2rem;
+            letter-spacing: 1px;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 0.7rem;
+        }
+
+        .footer-col ul li a {
+            color: var(--blanco);
+            text-decoration: none;
+            opacity: 0.8;
+            transition: var(--transicion);
+            font-size: 0.95rem;
+        }
+
+        .footer-col ul li a:hover {
+            opacity: 1;
+            color: var(--rojo-claro);
+            padding-left: 5px;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 0.8rem;
+            margin-top: 1rem;
+        }
+
+        .footer-social a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--blanco);
+            text-decoration: none;
+            transition: var(--transicion);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-social a:hover {
+            background: var(--rojo-marcial);
+            color: var(--blanco);
+            transform: translateY(-3px);
+            border-color: var(--rojo-claro);
+        }
+
+        .footer-bottom {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            font-size: 0.85rem;
+            opacity: 0.7;
+        }
+
+        /* ANIMACIONES */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 968px) {
+            .contacto-wrapper {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-toggle {
+                display: block;
+            }
+
+            .nav-menu {
+                position: fixed;
+                top: 70px;
+                left: 0;
+                right: 0;
+                background: var(--azul-profundo);
+                flex-direction: column;
+                padding: 2rem;
+                gap: 1.2rem;
+                transform: translateY(-150%);
+                transition: var(--transicion);
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            }
+
+            .nav-menu.active {
+                transform: translateY(0);
+            }
+
+            section {
+                padding: 4rem 1.5rem;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .contacto-info,
+            .contacto-form {
+                padding: 2rem;
+            }
+
+            .modal-body {
+                padding: 1.5rem;
+            }
+
+            .modal-header {
+                padding: 1.2rem 1.5rem;
+            }
+
+            .modal-footer-simple {
+                padding: 0 1.5rem 1.5rem;
+            }
+
+            .btn-modal-close {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-buttons {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .nav-logo-text {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVEGACIÓN -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#inicio" class="nav-logo" data-scroll>
+                <div class="nav-logo-text">
+                    <span class="line1">Taekwon-Do ITFU</span>
+                </div>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio" data-scroll>Inicio</a></li>
+                <li><a href="#beneficios" data-scroll>Beneficios</a></li>
+                <li><a href="#estudiantes" data-scroll>Para Estudiantes</a></li>
+                <li><a href="#instructores" data-scroll>Para Instructores</a></li>
+                <li><a href="#sedes" data-scroll>Sedes</a></li>
+                <li><a href="#contacto" data-scroll>Contacto</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Menú">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+        <div class="hero-decoration left">武</div>
+        <div class="hero-decoration right">道</div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-shield-halved"></i>
+                Unión Escuelas de Taekwon-Do de la concordia
+            </div>
+            <h1 class="hero-title">
+                Taekwon-Do ITFU
+                <span class="highlight">Cortesía · Integridad · Perseverancia · Autocontrol · Espíritu indomable</span>
+            </h1>
+            <p class="hero-subtitle">
+                *** Línea Grand Master Jorge Rogers, Presidente de FUTRA ***
+                <br><br>
+                Únete a nuestra escuela de Taekwon-Do ITFU. Ayudamos a formar personas dentro y fuera del tatami.
+            </p>
+            <div class="hero-buttons">
+                <a href="#estudiantes" class="btn btn-primary" data-scroll>
+                    <i class="fas fa-user-ninja"></i>
+                    Quiero Entrenar
+                </a>
+                <a href="#instructores" class="btn btn-secondary" data-scroll>
+                    <i class="fas fa-graduation-cap"></i>
+                    Soy Instructor
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section class="beneficios" id="beneficios">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-label">Por qué elegirnos</span>
+                <h2 class="section-title">¿Por qué elegir Taekwon-Do?</h2>
+                <p class="section-subtitle">Beneficios que transformarán tu vida</p>
+            </div>
+            <div class="beneficios-grid">
+                <div class="beneficio-card fade-in">
+                    <div class="beneficio-icon">
+                        <i class="fas fa-shield-halved"></i>
+                    </div>
+                    <h3>Defensa Personal</h3>
+                    <p>Aprende técnicas efectivas de defensa personal que te darán confianza y seguridad en cualquier situación.</p>
+                </div>
+                <div class="beneficio-card fade-in">
+                    <div class="beneficio-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Condición Física</h3>
+                    <p>Mejora tu fuerza, flexibilidad, resistencia y coordinación con entrenamientos completos y dinámicos.</p>
+                </div>
+                <div class="beneficio-card fade-in">
+                    <div class="beneficio-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Disciplina Mental</h3>
+                    <p>Desarrolla concentración, autocontrol y perseverancia que te ayudarán en todos los aspectos de tu vida.</p>
+                </div>
+                <div class="beneficio-card fade-in">
+                    <div class="beneficio-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Para Todas las Edades</h3>
+                    <p>Clases adaptadas para niños, jóvenes y adultos. Todos pueden practicar Taekwon-Do sin importar su edad.</p>
+                </div>
+                <div class="beneficio-card fade-in">
+                    <div class="beneficio-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Valores y Respeto</h3>
+                    <p>Fomentamos la cortesía, integridad, perseverancia, autocontrol y espíritu indomable.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROGRAMAS -->
+    <section class="programas" id="estudiantes">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-label">Nuestros Programas</span>
+                <h2 class="section-title">Comienza tu Camino en el Taekwon-Do</h2>
+                <p class="section-subtitle">Programas diseñados para tu nivel y objetivos</p>
+            </div>
+            <div class="programas-grid">
+                <div class="programa-card fade-in">
+                    <span class="programa-edad">4 a 12 años</span>
+                    <div class="programa-icon">
+                        <i class="fas fa-child-reaching"></i>
+                    </div>
+                    <h3>Programa Infantil</h3>
+                    <p>Para niños de 4 a 12 años. Desarrollamos habilidades motoras, disciplina y confianza a través del juego y la práctica.</p>
+                </div>
+                <div class="programa-card fade-in">
+                    <span class="programa-edad">13 a 17 años</span>
+                    <div class="programa-icon">
+                        <i class="fas fa-person-running"></i>
+                    </div>
+                    <h3>Programa Juvenil</h3>
+                    <p>Para adolescentes de 13 a 17 años. Entrenamiento técnico, preparación física y valores para su desarrollo integral.</p>
+                </div>
+                <div class="programa-card fade-in">
+                    <span class="programa-edad">+18 años</span>
+                    <div class="programa-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h3>Programa Adultos</h3>
+                    <p>Para mayores de 18 años. Clases de todos los niveles, desde principiantes hasta avanzados. Sin límite de edad.</p>
+                </div>
+            </div>
+            <div class="programas-cta fade-in">
+                <a href="#contacto" class="btn btn-dark" data-scroll>
+                    <i class="fas fa-ticket"></i>
+                    Reserva tu Clase de Prueba Gratis
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- INSTRUCTORES -->
+    <section class="instructores" id="instructores">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-label">Línea ITF</span>
+                <h2 class="section-title">Únete a Nuestra Línea ITFU</h2>
+                <p class="section-subtitle">Forma parte de una red internacional de instructores certificados</p>
+            </div>
+            <div class="instructores-grid">
+                <div class="instructor-card fade-in">
+                    <div class="instructor-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Certificación Oficial</h3>
+                    <p>Obtén tu certificación como instructor ITFU con reconocimiento internacional y respaldo de nuestra federación.</p>
+                </div>
+                <div class="instructor-card fade-in">
+                    <div class="instructor-icon">
+                        <i class="fas fa-chalkboard-user"></i>
+                    </div>
+                    <h3>Formación Continua</h3>
+                    <p>Acceso a seminarios, cursos de actualización y capacitación técnica con maestros de alto nivel.</p>
+                </div>
+                <div class="instructor-card fade-in">
+                    <div class="instructor-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Red Internacional</h3>
+                    <p>Conecta con instructores de todo el mundo, participa en eventos internacionales y expande tus horizontes.</p>
+                </div>
+                <div class="instructor-card fade-in">
+                    <div class="instructor-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Desarrollo Profesional</h3>
+                    <p>Apoyo para abrir tu propia escuela, materiales didácticos y herramientas para crecer como instructor.</p>
+                </div>
+            </div>
+            <div class="instructores-cta fade-in">
+                <a href="#contacto" class="btn btn-primary" data-scroll>
+                    <i class="fas fa-envelope"></i>
+                    Contactar con nosotros
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEDES -->
+    <section class="sedes" id="sedes">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-label">Ubicaciones</span>
+                <h2 class="section-title">Nuestras Sedes</h2>
+                <p class="section-subtitle">Encuentra la escuela más cercana a tu casa</p>
+            </div>
+            <div class="sedes-grid">
+
+                <!-- SEDE 1: Sede Central -->
+                <div class="sede-card fade-in">
+                    <div class="sede-header">
+                        <h3>Sede Central</h3>
+                        <div class="sede-ciudad">
+                            <i class="fas fa-location-dot"></i>
+                            Concordia
+                        </div>
+                    </div>
+                    <div class="sede-body">
+                        <div class="sede-item">
+                            <i class="fas fa-building"></i>
+                            <div>
+                                <strong>Club Atletico Ferrocarril</strong>
+                                Buenos Aires 235
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sede-footer">
+                        <button class="btn-info" data-open-modal>
+                            <i class="fas fa-circle-info"></i>
+                            Info
+                        </button>
+                    </div>
+                    <!-- ============================================ -->
+                    <!-- EDITAR AQUI LA INFORMACION DE ESTA SEDE -->
+                    <!-- ============================================ -->
+                    <div class="sede-detalle" hidden>
+                        <div class="modal-info-section">
+                            <div class="modal-info-label"><i class="fas fa-location-dot"></i> Dirección</div>
+                            <div class="modal-info-text">Club Atlético Ferrocarril — Buenos Aires 235, Concordia, Entre Ríos.</div>
+                        </div>
+                        <div class="modal-info-section">
+                            <div class="modal-info-label"><i class="fas fa-clock"></i> Horarios de entrenamiento</div>
+                            <div class="modal-info-text">
+                                <strong>Lunes, Miércoles y Viernes:</strong> de 19:30 a 21:30 hs
+                            </div>
+                        </div>
+                        <div class="modal-info-section">
+                            <div class="modal-info-label"><i class="fas fa-users"></i> Clases disponibles</div>
+                            <div class="modal-info-text">Programa Infantil, Juvenil y Adultos. Todos los niveles.</div>
+                        </div>
+                        <div class="modal-info-section">
+                            <div class="modal-info-label"><i class="fas fa-envelope"></i> Contacto directo</div>
+                            <div class="modal-info-text">lcponti@gmail.com</div>
+                        </div>
+                        <div class="modal-info-section">
+                            <div class="modal-info-label"><i class="fab fa-instagram"></i> Seguinos en Instagram</div>
+                            <div class="modal-info-text">
+                                <a href="https://www.instagram.com/caf.taekwondo.concordia" target="_blank" rel="noopener" class="modal-instagram-link">
+                                    <i class="fab fa-instagram"></i>
+                                    @caf.taekwondo.concordia
+                                </a>
+                            </div>
+                        </div>
+                        <div class="modal-info-section">
+                            <div class="modal-info-label"><i class="fas fa-circle-info"></i> Información adicional</div>
+                            <div class="modal-info-text">Sede principal de la Unión Escuelas de Taekwon-Do de la Concordia. Contamos con tatami reglamentario y vestuario.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SEDE 2: Instituto Won-Hyo -->
+                <div class="sede-card fade-in">
+                    <div class="sede-header">
+                        <h3>Instituto Won-Hyo</h3>
+                        <div class="sede-ciudad">
+                            <i class="fas fa-location-dot"></i>
+                            Concordia
+                        </div>
+                    </div>
+                    <div class="sede-body">
+                        <div class="sede-item">
+                            <i class="fas fa-building"></i>
+                            <div>
+                                <strong>Instituto Feeling Dance</strong>
+                                Velez Sarsfield 190
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sede-footer">
+                        <button class="btn-info" data-open-modal>
+                            <i class="fas fa-circle-info"></i>
+                            Info
+                        </button>
+                    </div>
+                    <!-- ============================================ -->
+                    <!-- EDITAR AQUI LA INFORMACION DE ESTA SEDE -->
+                    <!-- ============================================ -->
+                    <div class="sede-detalle" hidden>
+                        <div class="modal-info-section">
+                            <div class="modal-info-label"><i class="fas fa-location-dot"></i> Dirección</div>
+                            <div class="modal-info-text">Instituto Feeling Dance — Vélez Sarsfield 190, Concordia, Entre Ríos.</div>
+                        </div>
+                        <div class="modal-info-section">
+                            <div class="modal-info-label"><i class="fas fa-clock"></i> Horarios de entrenamiento</div>
+                            <div class="modal-info-text">
+                                <strong>Lunes y Miércoles:</strong> de 19:00 a 20:00 hs
+                            </div>
+                        </div>
+                        <div class="modal-info-section">
+                            <div class="modal-info-label"><i class="fas fa-user-tie"></i> Instructor a cargo</div>
+                            <div class="modal-info-text">Busabum nim Maximiliano Denig, III Dan ITFU</div>
+                        </div>
+                        <div class="modal-info-section">
+                            <div class="modal-info-label"><i class="fas fa-users"></i> Clases disponibles</div>
+                            <div class="modal-info-text">Programa Infantil, Juvenil y Adultos.</div>
+                        </div>
+                        <!--<div class="modal-info-section">
+                            <div class="modal-info-label"><i class="fab fa-instagram"></i> Seguinos en Instagram</div>
+                            <div class="modal-info-text">
+                                <a href="https://www.instagram.com/caf.taekwondo.concordia" target="_blank" rel="noopener" class="modal-instagram-link">
+                                    <i class="fab fa-instagram"></i>
+                                    @caf.taekwondo.concordia
+                                </a>
+                            </div>
+                        </div>-->
+                        <div class="modal-info-section">
+                            <div class="modal-info-label"><i class="fas fa-circle-info"></i> Información adicional</div>
+                            <div class="modal-info-text">El Instituto Won-Hyo cuenta con tatami oficial y vestuarios.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SEDE 3: Instituto Hwa-Rang -->
+                <div class="sede-card fade-in">
+                    <div class="sede-header">
+                        <h3>Instituto Hwa-Rang</h3>
+                        <div class="sede-ciudad">
+                            <i class="fas fa-location-dot"></i>
+                            Puerto Yerua
+                        </div>
+                    </div>
+                    <div class="sede-body">
+                        <div class="sede-item">
+                            <i class="fas fa-building"></i>
+                            <div>
+                                <strong>SUM Salon de usos multiples</strong>
+                                Puerto Yerua
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sede-footer">
+                        <button class="btn-info" data-open-modal>
+                            <i class="fas fa-circle-info"></i>
+                            Info
+                        </button>
+                    </div>
+                    <!-- ============================================ -->
+                    <!-- EDITAR AQUI LA INFORMACION DE ESTA SEDE -->
+                    <!-- ============================================ -->
+                    <div class="sede-detalle" hidden>
+                        <div class="modal-info-section">
+                            <div class="modal-info-label"><i class="fas fa-location-dot"></i> Dirección</div>
+                            <div class="modal-info-text">Supremo Entrerriano y Alfredo Derudder (al lado del Centro de Jubilados), Puerto Yeruá.</div>
+                        </div>
+                        <div class="modal-info-section">
+                            <div class="modal-info-label"><i class="fas fa-clock"></i> Horarios de entrenamiento</div>
+                            <div class="modal-info-text">
+                                <strong>Martes:</strong><br>
+                                Infantiles (5 a 11 años): 18:00 hs<br>
+                                Jóvenes y adultos (12 años en adelante): 19:00 hs<br><br>
+                                <strong>Sábado:</strong><br>
+                                Infantiles (5 a 11 años): 11:00 hs<br>
+                                Jóvenes y adultos (12 años en adelante): 10:00 hs
+                            </div>
+                        </div>
+                        <div class="modal-info-section">
+                            <div class="modal-info-label"><i class="fas fa-user-tie"></i> Instructor a cargo</div>
+                            <div class="modal-info-text">Busabum nim Tomas Ballesteros Saucedo</div>
+                        </div>
+                        <div class="modal-info-section">
+                            <div class="modal-info-label"><i class="fas fa-users"></i> Clases disponibles</div>
+                            <div class="modal-info-text">Programa Infantil, Juvenil y Adultos. Todos los niveles.</div>
+                        </div>
+                        <!--<div class="modal-info-section">
+                            <div class="modal-info-label"><i class="fab fa-instagram"></i> Seguinos en Instagram</div>
+                            <div class="modal-info-text">
+                                <a href="https://www.instagram.com/caf.taekwondo.concordia" target="_blank" rel="noopener" class="modal-instagram-link">
+                                    <i class="fab fa-instagram"></i>
+                                    @caf.taekwondo.concordia
+                                </a>
+                            </div>
+                        </div>-->
+                        <div class="modal-info-section">
+                            <div class="modal-info-label"><i class="fas fa-circle-info"></i> Información adicional</div>
+                            <div class="modal-info-text">Sede en localidad de Puerto Yeruá. Consultar disponibilidad de inscripciones.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SEDE 4: Instituto In-Nae -->
+                <div class="sede-card fade-in">
+                    <div class="sede-header">
+                        <h3>Instituto In-Nae</h3>
+                        <div class="sede-ciudad">
+                            <i class="fas fa-location-dot"></i>
+                            Concepcion del Uruguay
+                        </div>
+                    </div>
+                    <div class="sede-body">
+                        <div class="sede-item">
+                            <i class="fas fa-building"></i>
+                            <div>
+                                <strong>ATE</strong>
+                                3 de febrero 180
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sede-footer">
+                        <button class="btn-info" data-open-modal>
+                            <i class="fas fa-circle-info"></i>
+                            Info
+                        </button>
+                    </div>
+                    <!-- ============================================ -->
+                    <!-- EDITAR AQUI LA INFORMACION DE ESTA SEDE -->
+                    <!-- ============================================ -->
+                    <div class="sede-detalle" hidden>
+                        <div class="modal-info-section">
+                            <div class="modal-info-label"><i class="fas fa-location-dot"></i> Dirección</div>
+                            <div class="modal-info-text">ATE — 3 de Febrero 180, Concepción del Uruguay, Entre Ríos.</div>
+                        </div>
+                        <div class="modal-info-section">
+                            <div class="modal-info-label"><i class="fas fa-clock"></i> Horarios de entrenamiento</div>
+                            <div class="modal-info-text">
+                                <strong>Martes y Jueves:</strong><br>
+                                Infantiles: 18:00 hs<br>
+                                Juveniles y Adultos: 19:00 hs
+                            </div>
+                        </div>
+                        <div class="modal-info-section">
+                            <div class="modal-info-label"><i class="fas fa-user-tie"></i> Instructor a cargo</div>
+                            <div class="modal-info-text">Sabum nim IV Dan Matias Muntes</div>
+                        </div>
+                        <div class="modal-info-section">
+                            <div class="modal-info-label"><i class="fas fa-users"></i> Clases disponibles</div>
+                            <div class="modal-info-text">Programa Adultos. Todos los niveles.</div>
+                        </div>
+                        <div class="modal-info-section">
+                            <div class="modal-info-label"><i class="fab fa-instagram"></i> Seguinos en Instagram</div>
+                            <div class="modal-info-text">
+                                <a href="https://www.instagram.com/taekwondo_in_nae_?cnvx=eXpleWJtajQ2d2pt" target="_blank" rel="noopener" class="modal-instagram-link">
+                                    <i class="fab fa-instagram"></i>
+                                    @taekwondo_in_nae_
+                                </a>
+                            </div>
+                        </div>
+                        <div class="modal-info-section">
+                            <div class="modal-info-label"><i class="fas fa-circle-info"></i> Información adicional</div>
+                            <div class="modal-info-text">Sede en Concepción del Uruguay. Consultar disponibilidad de inscripciones.</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- MODAL INFORMATIVO (solo lectura) -->
+    <div class="modal-overlay" id="modalSede" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div>
+                    <div class="modal-title" id="modalTitle">Información de la Sede</div>
+                    <div class="modal-subtitle">Detalles de la sede seleccionada</div>
+                </div>
+                <button class="modal-close" data-close-modal aria-label="Cerrar">
+                    <i class="fas fa-xmark"></i>
+                </button>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- El contenido se carga dinámicamente desde el HTML de cada card -->
+            </div>
+            <div class="modal-footer-simple">
+                <button class="btn-modal-close" data-close-modal>
+                    <i class="fas fa-xmark"></i>
+                    Cerrar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTACTO -->
+    <section class="contacto" id="contacto">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-label">Hablemos</span>
+                <h2 class="section-title">Contáctanos</h2>
+                <p class="section-subtitle">Estamos aquí para responder tus preguntas</p>
+            </div>
+            <div class="contacto-wrapper">
+                <div class="contacto-info fade-in">
+                    <h3>Información de Contacto</h3>
+                    <p>¿Listo para comenzar tu camino en el Taekwon-Do? Escríbenos y te responderemos a la brevedad.</p>
+                    <div class="contacto-item">
+                        <div class="contacto-item-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contacto-item-text">
+                            <strong>Email</strong>
+                            lcponti@gmail.com
+                        </div>
+                    </div>
+                    <div class="contacto-item">
+                        <div class="contacto-item-icon">
+                            <i class="fas fa-location-dot"></i>
+                        </div>
+                        <div class="contacto-item-text">
+                            <strong>Ubicación</strong>
+                            Concordia, Entre Rios, República Argentina
+                        </div>
+                    </div>
+                    <div class="contacto-item">
+                        <div class="contacto-item-icon">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                        <div class="contacto-item-text">
+                            <strong>Instagram</strong>
+                            @caf.taekwondo.concordia
+                        </div>
+                    </div>
+                </div>
+                <form class="contacto-form fade-in" name="contacto" method="POST" data-netlify="true" netlify-honeypot="bot-field" onsubmit="handleSubmit(event)">
+                    <input type="hidden" name="form-name" value="contacto">
+                    <p style="display:none;">
+                        <label>No llenar esto si sos humano: <input name="bot-field"></label>
+                    </p>
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo *</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" id="telefono" name="telefono">
+                    </div>
+                    <div class="form-group">
+                        <label for="interes">Me interesa *</label>
+                        <select id="interes" name="interes" required>
+                            <option value="">Selecciona una opción</option>
+                            <option value="clases">Tomar clases de Taekwon-Do</option>
+                            <option value="instructor">Unirme como instructor ITFU</option>
+                            <option value="info">Información general</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje"></textarea>
+                    </div>
+                    <button type="submit" class="form-submit">
+                        <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h4>Taekwon-Do ITFU</h4>
+                <p>Formando personas con disciplina, respeto y excelencia desde hace más de 15 años.</p>
+                <div class="footer-contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>lcponti@gmail.com</span>
+                </div>
+                <div class="footer-contact-item">
+                    <i class="fas fa-location-dot"></i>
+                    <span>Concordia, Entre Rios, República Argentina</span>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h5>Enlaces Rápidos</h5>
+                <ul>
+                    <li><a href="#beneficios" data-scroll>Beneficios</a></li>
+                    <li><a href="#estudiantes" data-scroll>Programas</a></li>
+                    <li><a href="#instructores" data-scroll>Instructores</a></li>
+                    <li><a href="#contacto" data-scroll>Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5>Síguenos</h5>
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/caf.taekwondo.concordia" target="_blank" rel="noopener" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" aria-label="YouTube">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Union Escuelas de Taekwon-Do de la concordia. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        // ============================================
+        // SCROLL SUAVE CON EFECTO DE DESACELERACIÓN
+        // ============================================
+        
+        function easeInOutCubic(t) {
+            return t < 0.5
+                ? 4 * t * t * t
+                : 1 - Math.pow(-2 * t + 2, 3) / 2;
+        }
+
+        function smoothScrollTo(targetPosition, duration = 1200) {
+            const startPosition = window.pageYOffset;
+            const distance = targetPosition - startPosition;
+            let startTime = null;
+
+            function animation(currentTime) {
+                if (startTime === null) startTime = currentTime;
+                const timeElapsed = currentTime - startTime;
+                const progress = Math.min(timeElapsed / duration, 1);
+                const ease = easeInOutCubic(progress);
+
+                window.scrollTo(0, startPosition + distance * ease);
+
+                if (timeElapsed < duration) {
+                    requestAnimationFrame(animation);
+                }
+            }
+
+            requestAnimationFrame(animation);
+        }
+
+        document.querySelectorAll('a[data-scroll]').forEach(link => {
+            link.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href.startsWith('#')) {
+                    e.preventDefault();
+                    const targetId = href.substring(1);
+                    const targetElement = document.getElementById(targetId);
+                    
+                    if (targetElement) {
+                        const navbarHeight = document.querySelector('.navbar').offsetHeight;
+                        const targetPosition = targetElement.getBoundingClientRect().top + window.pageYOffset - navbarHeight;
+                        
+                        smoothScrollTo(targetPosition, 1200);
+
+                        const navMenu = document.getElementById('navMenu');
+                        if (navMenu.classList.contains('active')) {
+                            navMenu.classList.remove('active');
+                        }
+                    }
+                }
+            });
+        });
+
+        // ============================================
+        // NAVBAR SCROLL EFFECT
+        // ============================================
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // ============================================
+        // MOBILE MENU TOGGLE
+        // ============================================
+        const navToggle = document.getElementById('navToggle');
+        const navMenu = document.getElementById('navMenu');
+        navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // ============================================
+        // FADE IN ON SCROLL
+        // ============================================
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // ============================================
+        // MODAL INFORMATIVO DE SEDES (SOLO LECTURA)
+        // ============================================
+        const modal = document.getElementById('modalSede');
+        const modalBody = document.getElementById('modalBody');
+        const modalTitle = document.getElementById('modalTitle');
+
+        function openModal(sedeCard) {
+            // Leer el título de la sede
+            const titulo = sedeCard.querySelector('.sede-header h3').textContent;
+            modalTitle.textContent = titulo;
+
+            // Leer el contenido HTML del div .sede-detalle (oculto)
+            const detalle = sedeCard.querySelector('.sede-detalle');
+            if (detalle) {
+                modalBody.innerHTML = detalle.innerHTML;
+            } else {
+                modalBody.innerHTML = '<p style="text-align:center; color:var(--gris-medio);">Información no disponible.</p>';
+            }
+
+            modal.classList.add('active');
+            document.body.classList.add('modal-open');
+        }
+
+        function closeModal() {
+            modal.classList.remove('active');
+            document.body.classList.remove('modal-open');
+        }
+
+        // Abrir modal al hacer clic en botones "Info"
+        document.querySelectorAll('[data-open-modal]').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                e.preventDefault();
+                const card = this.closest('.sede-card');
+                if (card) openModal(card);
+            });
+        });
+
+        // Cerrar modal con botón X o botón Cerrar
+        document.querySelectorAll('[data-close-modal]').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                e.preventDefault();
+                closeModal();
+            });
+        });
+
+        // Cerrar modal al hacer clic fuera del contenido
+        modal.addEventListener('click', function(e) {
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+
+        // Cerrar modal con tecla Escape
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && modal.classList.contains('active')) {
+                closeModal();
+            }
+        });
+
+        // ============================================
+        // MANEJO DEL FORMULARIO CON NETLIFY
+        // ============================================
+        function handleSubmit(event) {
+            event.preventDefault();
+            const form = event.target;
+            const formData = new FormData(form);
+            const submitBtn = form.querySelector('.form-submit');
+            const originalText = submitBtn.innerHTML;
+            
+            // Mostrar estado de envío
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Enviando...';
+            submitBtn.disabled = true;
+            
+            fetch('/', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                body: new URLSearchParams(formData).toString()
+            })
+            .then(() => {
+                submitBtn.innerHTML = '<i class="fas fa-check"></i> ¡Mensaje enviado!';
+                submitBtn.style.background = '#2e7d32';
+                form.reset();
+                
+                setTimeout(() => {
+                    submitBtn.innerHTML = originalText;
+                    submitBtn.style.background = '';
+                    submitBtn.disabled = false;
+                }, 3000);
+            })
+            .catch((error) => {
+                submitBtn.innerHTML = '<i class="fas fa-exclamation-triangle"></i> Error al enviar';
+                submitBtn.style.background = '#c62828';
+                
+                setTimeout(() => {
+                    submitBtn.innerHTML = originalText;
+                    submitBtn.style.background = '';
+                    submitBtn.disabled = false;
+                }, 3000);
+            });
+        }
+    </script>
+</body>
+</html>
